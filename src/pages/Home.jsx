@@ -84,7 +84,7 @@ export default function Home() {
           {/* Social */}
           <div className="flex justify-center md:justify-start gap-4 sm:gap-5">
 
-            <a href="mailto:cse.kvishwa@gmail.com" className="bg-white p-3 sm:p-4 rounded-full shadow-lg hover:scale-110 transition">
+            <a href="mailto:wizkvishwa@gmail.com" className="bg-white p-3 sm:p-4 rounded-full shadow-lg hover:scale-110 transition">
               <FaEnvelope className="text-indigo-600 text-lg sm:text-xl" />
             </a>
 

@@ -2,13 +2,13 @@ export default function Experience() {
 
   const experiences = [
     {
-      title: "Cyber Security Intern",
-      org: "Anonymous India",
-      duration: "02 April 2026 onwards",
-      desc: "Will be learning and working on Cyber Security skills.",
-      cert: "https://drive.google.com/file/d/14yvNxjmdJ-vtUcb8rb6TVjnNi4F1I1A1/view?usp=sharing",
-      status: "Ongoing",
-      logo: "/logos/anony.png",
+      title: "Summer Intern",
+      org: "Vicharanshala Lab for Education Design, IIT Ropar",
+      duration: "01 June 2026 onwards",
+      desc: "Will be learning and working on MERN, AI, and ML Projects.",
+      cert: "#",
+      status: "Upcoming",
+      logo: "/logos/vled.png",
     },
     {
       title: "AI & Data Science Intern Trainee",

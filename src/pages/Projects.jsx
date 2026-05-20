@@ -19,7 +19,24 @@ export default function Projects() {
       live: "https://startup-cell-lnjpit.vercel.app/",
       tags: ["MERN", "Startup", "Web"],
     },
+    {
+      title: "High-Low Game",
+      description:
+        "A simple web-based High-Low number guessing game built using Flask, HTML, CSS, and JavaScript. Players are given a random number and must guess whether it is higher or lower than the computer's number.",
+      github: "https://github.com/kvishwa-dev/High-Low-Game",
+      live: "https://high-low-game-8g9r.onrender.com/",
+      tags: ["Python", "Web", "Flask"],
+    },
+    {
+      title: "Toxic Comment Classification",
+      description:
+        "A simple and interactive Streamlit web app that classifies user input as toxic or non-toxic using a trained machine learning model.",
+      github: "https://github.com/kvishwa-dev/toxic-comment-classification",
+    
+      tags: ["Python", "ML", "Streamlit"],
+    },
   ]
+  
 
   // 🎨 Tag color map
   const tagColors = {
@@ -28,6 +45,10 @@ export default function Projects() {
     Healthcare: "bg-red-100 text-red-600",
     Startup: "bg-yellow-100 text-yellow-600",
     Web: "bg-blue-100 text-blue-600",
+    Python: "bg-green-100 text-green-600",
+    Flask: "bg-orange-100 text-red-600",
+    ML: "bg-yellow-100 text-yellow-600",
+    Streamlit: "bg-red-100 text-purple-600",
   }
 
   return (
