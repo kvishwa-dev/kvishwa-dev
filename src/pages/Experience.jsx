@@ -13,7 +13,7 @@ export default function Experience() {
     {
       title: "AI & Data Science Intern Trainee",
       org: "C-DAC Patna",
-      duration: "02 May 2025 – 30 May 2025",
+      duration: "02 June 2025 – 30 June 2025",
       desc: "Worked on Machine Learning tasks including Regression, Classification, and SVM models.",
       cert: "https://drive.google.com/file/d/1nThYTTB8K5ErJzFBbybZIwJxD-k2tV2R/view?usp=sharing",
       status: "Completed",
