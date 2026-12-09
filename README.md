@@ -17,7 +17,6 @@ I enjoy solving real-world problems through intelligent systems and building imp
 ## 🧠 About Me
 
 - 🎓 B.Tech in Computer Science & Engineering  
-- 🎓 B.S. in Data Science & Programming
 - 📊 Strong interest in Machine Learning & AI Systems  
 - 🔬 Exploring AI for Cybersecurity & Secure Systems  
 
@@ -26,7 +25,7 @@ I enjoy solving real-world problems through intelligent systems and building imp
 ## 💻 Tech Stack
 
 **Languages:**  
-Java • Python • C • C++ • JavaScript   
+Python • C • C++ • Java • JavaScript   
 
 **Libraries:**  
 NumPy • Pandas • Matplotlib • Scikit-learn  
